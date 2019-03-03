@@ -1,5 +1,4 @@
-![](https://ibb.co/HPzN8Xh)
-### About unfollow bot
+![](https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjEotjalOfgAhVEMn0KHbc7Dc4Qjhx6BAgBEAM&url=https%3A%2F%2Fwww.pinterest.com%2Fpin%2F406027722629356168%2F&psig=AOvVaw1PEriFpXZi5EjQa90sqty5&ust=1551743380845700)### About unfollow bot
 
 1. Unfollow bot allows users to instantly unfollow a massive amount of users on twitter , but this only works for twitter at the moment , I will work on it for other websites later on.
 
