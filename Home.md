@@ -1,6 +1,4 @@
-![](file:///Users/aidenstickel/Downloads/LogoMakr_8vejPQ.png)
-# **Unfollow Bot Wiki**
-
+![](https://ibb.co/HPzN8Xh)
 ### About unfollow bot
 
 1. Unfollow bot allows users to instantly unfollow a massive amount of users on twitter , but this only works for twitter at the moment , I will work on it for other websites later on.
