@@ -10,6 +10,9 @@
 
 ### Is Unfollow bot free?
 
-1.Yes! Unfollow but is 100% free , no up front costs either! You can however donate to me on patreon and become and unfollow bot supporter! But this is not needed at all and you can run the program however you want! Unfollow up to a max of 1,000 people at once!
+Yes! Unfollow but is 100% free , no up front costs either! You can however donate to me on patreon and become and unfollow bot supporter! But this is not needed at all and you can run the program however you want! Unfollow up to a max of 1,000 people at once!
+
+### How to use
+Download our open source program
 
 
