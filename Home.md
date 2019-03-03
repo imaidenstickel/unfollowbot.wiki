@@ -1,3 +1,4 @@
+![](file:///Users/aidenstickel/Downloads/LogoMakr_8vejPQ.png)
 # **Unfollow Bot Wiki**
 
 ### About unfollow bot
