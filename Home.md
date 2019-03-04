@@ -11,6 +11,7 @@
 Yes! Unfollow but is 100% free , no up front costs either! You can however donate to me on patreon and become and unfollow bot supporter! But this is not needed at all and you can run the program however you want! Unfollow up to a max of 1,000 people at once!
 
 ### How to use
-Download our open source program
+Download our open source program , connect your twitter , then voilà. You can then unfollow people by the mass , free and legit!
 
+[[(https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwiMxa7S0OfgAhUMv54KHTb6DTMQjRx6BAgBEAU&url=https%3A%2F%2Frequestreduce.org%2Fcategories%2Frobotic-dog-clipart.html&psig=AOvVaw3VfeboPnzSnpdXl5bvOdq0&ust=1551759469405807)]]
 
