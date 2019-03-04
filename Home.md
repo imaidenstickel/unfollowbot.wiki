@@ -13,4 +13,3 @@ Yes! Unfollow but is 100% free , no up front costs either! You can however donat
 ### How to use
 Download our open source program , connect your twitter , then voilà. You can then unfollow people by the mass , free and legit!
 
-[[https://github.com/username/repository/blob/master/img/octocat.png|alt=octocat]]
